@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student MyPortal</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;min-height:100%;background:#fff}
+body{overflow-x:hidden;font-family:Arial,sans-serif}
+.portal-grid{
+  width:calc(100% - 32px);
+  max-width:1160px;
+  margin:22px auto 28px;
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  column-gap:30px;
+  row-gap:44px;
+  justify-content:center;
+  align-items:start;
+}
+.portal-tile{display:block;width:100%;aspect-ratio:1/1;overflow:hidden;border-radius:22px;text-decoration:none;}
+.portal-tile img{display:block;width:100%;height:100%;object-fit:contain;border:0}
+/* Center the final row of three apps under the six-column layout. */
+.portal-tile:nth-last-child(3){grid-column-start:3}
+@media(max-width:760px){.portal-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}.portal-tile:nth-last-child(3){grid-column-start:2}}
+@media(max-width:480px){.portal-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px;width:calc(100% - 20px);margin-top:14px}.portal-tile{border-radius:16px}.portal-tile:nth-last-child(3){grid-column-start:auto}}
+</style>
+</head>
+<body>
+<main class="portal-grid" aria-label="Student MyPortal applications">
+  <a class="portal-tile" href="https://classroom.google.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/B2VFmNzY/portal-image-002.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://api.imaginelearning.com/signin" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/7Np3wmjr/portal-image-003.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://sites.google.com/stu.wvusd.org/studentportal/destiny-discover" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/xWB8dDb/portal-image-004.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=2010d9d94d4ae845b18f&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/v4xTXp8T/portal-image-005.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=8ea68fa28d4b8410c13b&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/xtDdLwwx/portal-image-006.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=438e68d1e7dd83ad0ea4&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/YBQDzhvT/portal-image-007.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=8bf685529a555fe6bb2e&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/BH1sH8yf/portal-image-008.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/authorize?channel=clever&client_id=4c63c1cf623dce82caac&confirmed=true&redirect_uri=https%3A%2F%2Fclever.com%2Fin%2Fauth_callback&response_type=code&state=f3cd05716bd9c1596d4b2fac1a47a82dde2504d92a733f638abd2095f8e00081&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/9kbvbdLq/portal-image-009.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=3d09b9e95137ecda4ae0&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/Fk0xzFdz/portal-image-010.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=8f558452a9ee29ced8da&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/tpQHjZwm/portal-image-011.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://testing.illuminateed.com/auth/quick" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/DHsXGk7J/portal-image-012.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://wvusd.illuminatehc.com/google/" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/XkX9PmhW/portal-image-013.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://www.flocabulary.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/xq8cCHDx/portal-image-014.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=58a2387860cc09e7d1d1&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/Cpxv8xVz/portal-image-015.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=34f8e13e1970beafc328&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/rGJjNfq8/portal-image-016.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://walnutvalleyusd.aeries.net/student/LoginParent.aspx" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/SwfF6C4V/portal-image-017.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/MxPr85G0/portal-image-018.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=73a8b989d400a854ce7e&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/fYNNdDHn/portal-image-019.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://turnitin.com/login_page.asp?lang=en_us" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/zhzMbyFS/portal-image-020.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://sso.rumba.pk12ls.com/sso/login?service=https://cat.easybridge.pk12ls.com/ca/dashboard.htm&idpmetadata=https://www.wvusd.k12.ca.us" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/NdH9djDw/portal-image-021.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=58a2387860cc09e7d1d1&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/fYyYNbHk/portal-image-022.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=e605db5d079f9ef773&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/wZpHFCVH/portal-image-023.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=4ecc5f182c7f8eff2658&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/LdkV08qk/portal-image-024.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=a5248f16ea2c3509ebbd&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/fYQ7c25T/portal-image-025.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=4ec8e29af5487b83bf5a&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/tPnQnRxn/portal-image-026.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=864e828a4f44ba6c448d&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/hR4dDTF8/portal-image-027.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="http://my.pltw.org" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/V4BQthf/portal-image-028.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=f91423462f235104040f&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/8nYYXh53/portal-image-029.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=28bc8b7b4be2470d8e1c&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/vxqZy9NJ/portal-image-030.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://clever.com/oauth/instant-login?client_id=1a3bcfced3726d93850d&district_id=58cabcd1d2f34c00018e12ed" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/23tz8hm1/portal-image-031.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://login.microsoftonline.com/" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/BKNK8pxt/portal-image-032.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://classcompanion.com/login" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/DfWxqmm1/portal-image-033.png" alt="Portal app" loading="eager"></a>
+  <a class="portal-tile" href="https://www.canva.com/login/sso/c0c3e8f5-ef13-4094-a3f7-6419bf694a57" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/chm3RC5y/portal-image-034.png" alt="Portal app" loading="eager"></a>
+</main>
+</body>
+</html>
